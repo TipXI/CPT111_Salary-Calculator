@@ -1,0 +1,71 @@
+CPT111 - Staff Salary Calculator
+
+This is a simple console-based C++ application designed to calculate a staff member's monthly salary based on their qualification, years of service, and overtime hours.
+
+Features
+
+Dynamic Salary Calculation: Computes salary using different logic based on the staff's qualification level.
+
+Qualification Tiers: Calculates pay for four different qualification levels:
+
+A-Level
+
+Diploma
+
+Degree
+
+Masters
+
+Seniority Bonus: Salary includes a tiered bonus based on the number of years the staff member has worked (e.g., <3 years, 3-5 years, >5 years).
+
+Overtime Pay: Calculates additional pay based on overtime hours worked.
+
+Input Validation: Includes robust checks to ensure that user input for years of service and overtime hours is within a reasonable range (0-40 years, 0-50 hours).
+
+Looping Execution: Allows the user to calculate salaries for multiple staff members in a single session.
+
+Salary Calculation Logic
+
+The total salary is calculated as: Base Salary + Seniority Bonus + (Overtime Hours * Overtime Rate)
+
+The specific rates and bonuses are determined by the qualification:
+
+Qualification
+
+Base Salary (RM)
+
+Overtime Rate (RM/hr)
+
+Seniority Bonus (RM)
+
+A-Level
+
+600
+
+10
+
++100 (<3 yrs), +200 (3-5 yrs), +300 (>5 yrs)
+
+Diploma
+
+1200
+
+20
+
++200 (<3 yrs), +300 (3-5 yrs), +400 (>5 yrs)
+
+Degree
+
+2000
+
+30
+
++300 (<3 yrs), +400 (3-5 yrs), +500 (>5 yrs)
+
+Masters
+
+2800
+
+40
+
++400 (<3 yrs), +500 (3-5 yrs), +600 (>5 yrs)
